@@ -1,0 +1,38 @@
+.category-card {
+    border: 2px dashed black;
+    border-radius: 20%;
+    background-color: antiquewhite;
+    margin: 5px;
+    padding: 5px;
+    width: 170px;
+    text-decoration: underline;
+
+}
+
+.meal-card {
+    border: 2px dashed black;
+    border-radius: 9%;
+    background-color: antiquewhite;
+    margin: 5px;
+    padding: 5px;
+    width: 170px;
+    font-weight: bold;
+    font-size: 1.17em;
+    text-decoration: underline;
+}
+
+body {
+    min-width: 225px;
+}
+
+#categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#meals {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
